@@ -10,10 +10,10 @@ export interface Product {
   name: string;
   qty: number;
 }
-interface ProductPayload {
+export interface ProductPayload {
   id: number;
   name?: string;
-  qty?: number;
+  qty: number;
 }
 interface ProductActionType {
   type:
